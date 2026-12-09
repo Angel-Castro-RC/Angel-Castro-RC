@@ -1,5 +1,5 @@
 <h1 align="center">Hi 👋, I'm Angel Castro</h1>
-<h3 align="center">Aspiring Software Engineer | NLP & Data Analytics Enthusiast</h3>
+<h3 align="center">Aspiring Software Engineer | NLP | Data Analytics & Machine Learning Enthusiast</h3>
 
 <p align="left"> <img src="https://komarev.com/ghpvc/?username=angel-castro-rc&label=Profile%20views&color=0e75b6&style=flat" alt="angel-castro-rc" /> </p>
 
